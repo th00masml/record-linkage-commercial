@@ -25,6 +25,13 @@ No LLM comes near the +0.05 margin. On clean structured fields, use a rule.
 - Problem, source (Galton 1892, PD), preregistration + post-hoc notes: `PROBLEM.md`
 - Numbers and verdict: `RESULTS.md`
 - Licenses, data hash, model/tool versions: `DATA-LICENSES.md`; code is MIT (`LICENSE`)
+- Audit of ICE-ID's within-wave identity labels and the note on it: `NOTE-ICE-ID.md`, `audit/`
+  (also published as https://github.com/th00masml/ice-id-label-audit); merge/split items for a
+  follow-up agent study: `MERGE_SPLIT.md`
+- Second experiment, work in progress: `hybrid-census-linkage/` tests, under a pre-registered plan
+  (`input/ideas/gray-zone-triage-plan.md`), whether sending only the rule's uncertain pairs to
+  qwen2.5:14b cuts manual review; the plan freezes `src/baseline.py::b2` and the v1 prompt in
+  `src/score.py`, so it lives in this repo
 
 ## Run it
 
